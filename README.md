@@ -26,7 +26,7 @@ It uses **only NumPy and the Python standard library**—no Matplotlib, Pillow, 
 1. Clone the repository and enter the directory:
 
    ```bash
-   git clone git clone https://github.com/rsenykoff/MandelbrotExplorer
+   git clone https://github.com/rsenykoff/MandelbrotExplorer
    cd MandelbrotExplorer
    ```
 
