@@ -26,8 +26,8 @@ It uses **only NumPy and the Python standard library**—no Matplotlib, Pillow, 
 1. Clone the repository and enter the directory:
 
    ```bash
-   git clone [https://github.com/](https://github.com/)rsenykoff/MandelbrotExplorer.git
-   cd <MandelbrotExplorer>
+   git clone git clone https://github.com/rsenykoff/MandelbrotExplorer
+   cd MandelbrotExplorer
    ```
 
 2. Install NumPy:
