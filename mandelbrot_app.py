@@ -5,6 +5,8 @@ Requires only NumPy and Python's standard library (no Matplotlib/Tkinter/Pillow)
 Run:
     pip install numpy
     python3 mandelbrot_app.py
+
+LICENSE: MIT https://mit-license.org/
 """
 
 import math
