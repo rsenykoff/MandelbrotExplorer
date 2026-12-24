@@ -1,5 +1,6 @@
 # Mandelbrot Explorer
 <img width="1559" height="903" alt="image" src="https://github.com/user-attachments/assets/add4c36f-6f36-4f8e-a390-4cf7acf45115" />
+<img width="2556" height="1263" alt="image" src="https://github.com/user-attachments/assets/d75039bd-8a90-4f0f-8068-21f4817f14c6" />
 
 
 An interactive, browser-based Mandelbrot set explorer powered by Python, NumPy, and a built-in HTTP server. Zooming, panning, or resizing the window automatically recalculates the visible region of the complex plane at full resolution with adaptive iteration depth.
