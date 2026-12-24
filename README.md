@@ -171,4 +171,4 @@ On the client side, an `AbortController` and monotonic request sequence ID cance
 
 ## License
 
-Add your preferred license here (e.g., [MIT](LICENSE)).
+This is licensed under [MIT](LICENSE) and free for all to use and distribute.
